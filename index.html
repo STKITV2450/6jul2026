@@ -31,6 +31,12 @@
             *{
                 border: 10px solid #000;
             }
+            div,span#a1,span.b1,a[href="https://www.google.com"]{
+                display: inline-block;
+            }
+            h1::after{
+                content: url('./smily.gif');
+            }
         </style>
     </head>
     <body>
@@ -38,5 +44,6 @@
         <span id="a1">CSS Id selector. #</span>
         <span class="b1">CSS Class Selector</span>
         <a href="https://www.google.com">CSS Attribute selector</a>
+        <h1>CSS Pseudo Element Selector ::</h1>
     </body>
 </html>
